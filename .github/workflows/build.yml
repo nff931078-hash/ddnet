@@ -36,8 +36,8 @@ jobs:
       run: |
         mkdir release
         cd release
-        cmake -A x64 -DEXCEPTION_HANDLING=ON -DVULKAN=ON -DSERVER=OFF -DTOOLS=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE=. ..
-        cmake --build . --config Release --target DDNet
+        cmake -A x64 -DEXCEPTION_HANDLING=ON -DVULKAN=ON -DSERVER=OFF -DTOOLS=OFF -DDOWNLOAD_GTEST=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE=. ..
+        cmake --build . --config Release --target game-client
 
     - name: Package
       run: |
